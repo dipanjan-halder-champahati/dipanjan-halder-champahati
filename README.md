@@ -1,7 +1,7 @@
 ## Hi there 👋
 [![MasterHead](https://mir-s3-cdn-cf.behance.net/project_modules/fs/54b6c068097599.5b50bca476b9b.gif)]()
 
-<h1 align="center">Hi 🌏, I'm [Your Name]</h1>
+<h1 align="center">Hi 🌏, I'm Dipanjan Halder</h1>
 <h3 align="center">Roles and Positions separated by | </h3>
 
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/ko7twHhomhk8E/giphy.gif">
@@ -19,7 +19,7 @@
 - 📱 Exploring 
 - 🎨 Passionate about 
 - 📚 Always eager to 
-- 📫 Reach me at [**youremail@example.com**](mailto:youremail@example.com) <!-- 👉 Replace with your email -->
+- 📫 Reach me at [**mrdipanjanhalder@gmail.com**](mailto:mrdipanjanhalder@gmail.com) <!-- 👉 Replace with your email -->
 
 ---
 
@@ -28,7 +28,7 @@
 <p align="left">
   <!-- 👉 Replace all "username" or URLs below with your actual social handles -->
   <a href="https://linkedin.com/in/username" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="30"/></a>
-  <a href="https://instagram.com/username" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="30"/></a>
+  <a href="https://instagram.com/dipanjan.halder" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="30"/></a>
   <a href="https://www.youtube.com/channel/your-channel-id" target="_blank"><img src="https://skillicons.dev/icons?i=youtube" height="30"/></a>
 </p>
 
